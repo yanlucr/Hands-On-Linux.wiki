@@ -6,6 +6,7 @@
 Problemas ao Compilar
 * Certifique-se de que o Makefile esta configurado corretamente e que você tenha as bibliotecas e dependências necessárias
 
+
 Contato:
 * William Gomes - email
 * Silas Filho  - email
