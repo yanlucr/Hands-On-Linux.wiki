@@ -43,6 +43,7 @@ Alunos responsáveis:
 - Yan
 
 Implementação: armazenar tanto o comando quanto seu parâmetro dentro da variável usb_out_buffer antes de enviar para o usb_bulk_msg.
+
 Observações: trabalhar com strings em baixo nível é relativamente parecido com outras linguagens e bibliotecas, mudando apenas a abordagem, funções ou parâmetros utilizados.
 
 #  2.3- Sysfs no driver
