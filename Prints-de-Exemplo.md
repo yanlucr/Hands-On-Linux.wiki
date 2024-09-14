@@ -18,4 +18,6 @@
 * ADICIOANR PRINT
 
 * Saída no buffer do kernel
+* ADICIOANR PRINT
 * Valor escrito no arquivo led 1
+* ADICIOANR PRINT
