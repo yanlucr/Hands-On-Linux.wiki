@@ -1,7 +1,7 @@
 # Leitura e Escrita com Sysfs
 
 ## Exemplo de leitura de led:
-* cat /sys/kernel/smartlamp/ledd
+* cat /sys/kernel/smartlamp/led
 * ADICIONAR PRINTs
 
 ## Exemplo de leitura de ldr:
