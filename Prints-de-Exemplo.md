@@ -17,5 +17,5 @@
 * sudo dmesg -w
 * ADICIOANR PRINT
 
-Saída no buffer do kernel
+* Saída no buffer do kernel
 * Valor escrito no arquivo led 1
