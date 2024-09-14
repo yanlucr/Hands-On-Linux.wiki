@@ -12,14 +12,14 @@ Enumere os alunos responsáveis por essa task e as principais contribuições de
 #  2 - Compilar e rodar o driver mínimo no notebook
 
 Relatório (Use a aba Wiki do repositório)
-Titulo: 2 - Compilar e rodar o driver mínimo no notebook
 
-Descreva quais comandos de terminal você usou para descarregar o driver padrão do esp32
-Descreva brevemente quais comandos de terminal foram necessários para encontrar os ids do smartlamp
-Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
+Comandos utilizados:
+- lsusb -t (verificar VENDOR_ID e PROD_ID, assim como qual driver está operando atualmente)
+- insmod e rmmod (instalar e remover módulo do sistema respectivamente)
 
-
-
+Alunos responsáveis:
+- Álvaro
+- Yan
 
 #  2.1.1 Alterar Firmware para leitura da serial
  * Não é necessario relátorio
@@ -33,17 +33,17 @@ Descreva as dificuldades para tratar com o buffer e string em baixo nivel.
 
 Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
 
-
-
 #  2.2 Escrever na Serial
-Relatório Individual (Use a aba Wiki do repositório)
-Titulo: 2.2 - Fazer o driver escrever uma mensagem pela porta serial
 
-Descreva a sua implementação.
-Descreva as dificuldades para tratar com o buffer e string em baixo nivel.
+Comandos utilizados:
+- lsusb -t (verificar VENDOR_ID e PROD_ID, assim como qual driver está operando atualmente)
+- insmod e rmmod (instalar e remover módulo do sistema respectivamente)
 
-Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
+Alunos responsáveis:
+- Yan
 
+Implementação: armazenar tanto o comando quanto seu parâmetro dentro da variável usb_out_buffer antes de enviar para o usb_bulk_msg.
+Observações: trabalhar com strings em baixo nível é relativamente parecido com outras linguagens e bibliotecas, mudando apenas a abordagem, funções ou parâmetros utilizados.
 
 #  2.3- Sysfs no driver
 Relatório Individual (Use a aba Wiki do repositório)
