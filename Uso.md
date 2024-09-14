@@ -8,6 +8,7 @@ Para ler os valores do driver:
 * cat /sys/kernel/smartlamp/led
 * cat /sys/kernel/smartlamp/ldr
 
+
 ### Escrever valores:
 Para escrever valores no arquivo led:
 * echo 1 > /sys/kernel/smartlamp/led
