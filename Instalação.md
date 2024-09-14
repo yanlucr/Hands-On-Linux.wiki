@@ -23,10 +23,9 @@
 1. Carregue o firmware com Skatch -> Upload
 
 Driver do Kernel
-1. Clone o repositório do projeto 
-git clone https://github.com/yanlucr/Hands-On-Linux.git
-cd Hands-On-Linux/smartlamp-kernel-module
-2. Compile o driver - make
-3. Carregue o módulo - sudo insmod sysfs.ko
+1. Clone o repositório do projeto: git clone https://github.com/yanlucr/Hands-On-Linux.git e cd Hands-On-Linux/smartlamp-kernel-module
+2. Compile o driver: make
+3. Carregue o módulo: sudo insmod sysfs.ko
+4. Verifique se o módulo foi carregado: dmesg | tail
 
    
