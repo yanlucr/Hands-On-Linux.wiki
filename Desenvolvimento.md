@@ -11,7 +11,7 @@ O arquivo principal do driver é o sysfs.c, que implementa as funções attr_sho
 * Proíbe a escrita no arquivo ldr, retornando erro
 * Permite escrever um valor no arquivo led e exibe o valor escrito no buffer do kernel usando o printk.
 
-Funções importantes
+## Funções importantes
 * usb_probe - função chamada quando o dispositivo é conectado
 * usb_disconnect - função chamada quando o dispositivo é desconectado
 * attr_show - exibe valores lidos
