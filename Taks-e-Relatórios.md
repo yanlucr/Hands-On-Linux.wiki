@@ -1,4 +1,4 @@
-* 1 - Montar o prototipo ESP32 e firmware a partir das especificações
+#  1 - Montar o prototipo ESP32 e firmware a partir das especificações
 
 Relatório (Use a aba Wiki do repositório)
 Titulo: 1 - Montar o prototipo ESP32 e firmware a partir das especificações
@@ -9,7 +9,7 @@ Enumere os alunos responsáveis por essa task e as principais contribuições de
 
 
 
-* 2 - Compilar e rodar o driver mínimo no notebook
+#  2 - Compilar e rodar o driver mínimo no notebook
 
 Relatório (Use a aba Wiki do repositório)
 Titulo: 2 - Compilar e rodar o driver mínimo no notebook
@@ -21,10 +21,10 @@ Enumere os alunos responsáveis por essa task e as principais contribuições de
 
 
 
-* 2.1.1 Alterar Firmware para leitura da serial
+#  2.1.1 Alterar Firmware para leitura da serial
  * Não é necessario relátorio
 
-* 2.1.2 Alterar função usb_read_serial
+#  2.1.2 Alterar função usb_read_serial
 Relatório Individual (Use a aba Wiki do repositório)
 Titulo: 2.1.2 - Fazer o driver ler uma mensagem pela porta serial
 
@@ -35,7 +35,7 @@ Enumere os alunos responsáveis por essa task e as principais contribuições de
 
 
 
-* 2.2 Escrever na Serial
+#  2.2 Escrever na Serial
 Relatório Individual (Use a aba Wiki do repositório)
 Titulo: 2.2 - Fazer o driver escrever uma mensagem pela porta serial
 
@@ -45,7 +45,7 @@ Descreva as dificuldades para tratar com o buffer e string em baixo nivel.
 Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
 
 
-* 2.3- Sysfs no driver
+#  2.3- Sysfs no driver
 Relatório Individual (Use a aba Wiki do repositório)
 Titulo: 2.3 - Sysfs no driver
 
@@ -56,14 +56,14 @@ Enumere os alunos responsáveis por essa task e as principais contribuições de
 
 
 
-* 3.1.1 Integração - Criar função usb_send_cmd
+#  3.1.1 Integração - Criar função usb_send_cmd
  * Não é necessario relátorio
 
 
 
-* 3.1.2 Integração - Sysfs
+#  3.1.2 Integração - Sysfs
  * Não é necessario relátorio
 
-* 4- Finalizar o Repositório
+#  4- Finalizar o Repositório
  * Não é necessario relátorio
 
