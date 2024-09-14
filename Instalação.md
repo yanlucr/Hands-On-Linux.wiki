@@ -1,21 +1,21 @@
 # Requisitos
 
-Hardware
+## Hardware
 * ESP32
 * Sensor LDR
 * LED
 * Protoboard
 * Cabos
 
-Software
+## Software
 * linux com Kernel >= 4.0
 * Arduino IDE
 * Compilador GCC
 * Make
 
-Passos para instalação
+## Passos para instalação
 
-Firmware ESP32
+### Firmware ESP32
 1. Abra o Arduino IDE
 1. Carregue o firmware smartlamp.ino
 1. Selecione a placa Node32s em ferramentas -> Placa
