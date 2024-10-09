@@ -25,13 +25,16 @@ Alunos responsáveis:
  * Não é necessario relátorio
 
 #  2.1.2 Alterar função usb_read_serial
-Relatório Individual (Use a aba Wiki do repositório)
-Titulo: 2.1.2 - Fazer o driver ler uma mensagem pela porta serial
 
-Descreva a sua implementação.
-Descreva as dificuldades para tratar com o buffer e string em baixo nivel.
+Alunos responsáveis:
+- Silas
+- Yan
 
-Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
+Implementação: ler caractere por caractere até ler a resposta esperada, depois ler apenas a parte numérica da resposta e retornar.
+
+Observações e dificuldades:
+- Diferentes placas ESP-32 exibiram comportamentos diferentes: enquanto algumas tinha bastante lixo serial e retornava um caractere por vez, outras não exibiam lixo serial e retornavam a string inteira de uma vez.
+- Uma das dificuldades enfrentadas foi o tratamento da string retornada pelo ESP. Essa string poderia vir prefixada com muito lixo serial e também não terminava com o caractere 0, que caracteriza uma string, tornando inconsistente o uso de funções como strstr, sprintf, etc.
 
 #  2.2 Escrever na Serial
 
@@ -64,7 +67,6 @@ Enumere os alunos responsáveis por essa task e as principais contribuições de
 #  3.1.2 Integração - Sysfs
  * Não é necessario relátorio
 
-#  4.1 - Adicionar DHT no protótipo e no Firmware
-
-
+#  4- Finalizar o Repositório
+ * Não é necessario relátorio
 
