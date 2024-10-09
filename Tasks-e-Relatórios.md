@@ -67,6 +67,15 @@ Enumere os alunos responsáveis por essa task e as principais contribuições de
 #  3.1.2 Integração - Sysfs
  * Não é necessario relátorio
 
-#  4- Finalizar o Repositório
+#  4- Adicionar DHT
  * Não é necessario relátorio
 
+#  4.1 Adicionar DHT no protótipo e firmware
+
+Comandos novos:
+- GET_TEM 
+- GET_HUM 
+
+Alunos responsáveis:
+- Juan
+- Darlysson
