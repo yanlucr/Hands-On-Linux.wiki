@@ -73,8 +73,8 @@ Enumere os alunos responsáveis por essa task e as principais contribuições de
 #  4.1 Adicionar DHT no protótipo e firmware
 
 Comandos novos:
-- GET_TEM 
-- GET_HUM 
+- GET_TEM (Função responsável por ler os valores do DHT e destinados a temperatura  e retorná-los no serial) 
+- GET_HUM (Função responsável por ler os valores do DHT e destinados a umidade e retorná-los no serial)
 
 Alunos responsáveis:
 - Juan
